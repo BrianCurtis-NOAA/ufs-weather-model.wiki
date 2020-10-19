@@ -1,22 +1,22 @@
-**[[Home]]**
+- **[Home](Home)**
 
-**[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
+- **[Creating a GitHub Account for Development Work](/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)**
 
-**[[Getting Started]]**<br>
-&nbsp;&nbsp;[[1 Download the Code|Getting-Started#1-download-the-model-source-code]]<br>
-&nbsp;&nbsp;[[2 Compile the Model|Getting Started#2-compile-the-model]]<br>
-&nbsp;&nbsp;[[3 Download a Test Case|Getting Started#3-download-a-test-case]]<br>
-&nbsp;&nbsp;[[4 Run the Test Case|Getting Started#4-run-the-test-case]]<br>
-&nbsp;&nbsp;[[5 Check Your Results|Getting Started#5-check-your-results]]<br>
+- **[Getting Started](Getting-Started)**
+  1. [Download the Code](Getting-Started#1-download-the-model-source-code)
+  1. [Compile the Model](Getting-Started#2-compile-the-model)
+  1. [Download a Test Case](Getting-Started#3-download-a-test-case)
+  1. [Run the Test Case](Getting-Started#4-run-the-test-case)
+  1. [Check Your Results](Getting-Started#5-check-your-results)
 
-**Developer Information**
-* [[Commit Queue]]
-* [[Templates for issues and pull requests available]]
-* [[Making code changes in the UFS weather model using the GitHub repository|Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents]]
-* [[Running regression tests|Running-regression-test-using-rt.sh]]
-* [[Running unit tests|Running-unit-tests-using-utest]]
+- **Developer Information**
+  - [[Commit Queue]]
+  - [[Templates for issues and pull requests available]]
+  - [Making code changes in the UFS weather model using the GitHub repository](../Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
+  - [[Running regression tests|Running-regression-test-using-rt.sh]]
+  - [[Running unit tests|Running-unit-tests-using-utest]]
 
-**[[Regression Test Policy for Weather Model Platforms and Compilers]]** 
+- **[[Regression Test Policy for Weather Model Platforms and Compilers]]** 
 
 ---
 **Wiki Links**
