@@ -1,20 +1,8 @@
 # UFS-Model Code Development
-## Obtaining code
-1. Forking the authoritative repository
-1. Cloning your fork
-1. Checking out the develop branch
-1. Retrieve submodule files
-## Making changes & Committing
-### Create feature/bugfix branch
-## Pushing code 
 
-* We use a hierarchical code structure.
-* The model and its subcomponents are housed in authoritative (official) repositories. The UFS weather model uses git submodules to manage its subcomponents.
-* All the authoritative repositories are read-only for users.
-* Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
-* Branches under the authoritative repositories are protected.
+## Hierarchical code structure.
 
-## [ufs-weather-model](/ufs-community/ufs-weather-model)
+### UFS-[Weather](/ufs-community/ufs-weather-model)-Model Submodules
 * [FMS](/NOAA-GFDL/FMS)
 * [NEMS](/NOAA-EMC/NEMS)
   * [NCEPLIBS-pyprodutil](/NOAA-EMC/NCEPLIBS-pyprodutil)
@@ -31,11 +19,52 @@
 * **CMEPS-interface**
   * [CMEPS](/NOAA-EMC/CMEPS)
 
-## Before you start:
-If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
-* [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
-* [Get added to the NOAA-EMC org people list](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.8w6uqmrbvpyg)
+#### Notes
+* The model and its subcomponents are housed in authoritative (official) repositories. The UFS weather model uses git submodules to manage its subcomponents.
+* All the authoritative repositories are read-only for users.
+* Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
+* Branches under the authoritative repositories are protected.
 
+## Obtaining code (Using ufs-weather-model repository as an example)
+### Before you start:
+*If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
+  * [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
+  * [Get added to the NOAA-EMC org people list](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.8w6uqmrbvpyg)
+### Forking the authoritative repository
+#### Why Choose Forking?
+* A fork is a copy of a repository. You manage your own fork.
+* Forks let you make changes to a project without affecting the original repository
+* You can fetch updates from the original repository
+* You can submit changes to the original repository with pull requests
+For more details, please see [Working with forks](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks)
+
+1. Test1
+    * C
+    * D
+1. Test2
+    * A
+    * B
+
+1. Create a fork via github:  
+   *  Login to your personal GitHub account  
+   *  Go to the official code repository website (e.g. https://github.com/ufs-community/ufs-weather-model), click on “fork” on the top right corner.  You will see the repository in your own GitHub account.
+ 1. Cloning your fork
+   ```shell
+   git clone https://github.com/<your github username>/ufs-weather-model
+   ```
+
+1. Checking out the develop branch
+1. Retrieve submodule files
+## Making changes & Committing
+### Create feature/bugfix branch
+## Pushing code 
+
+
+
+
+
+---
+---
 ## Forking git workflow for getting development into the authoritative repositories
 
 The main steps involved in the forking workflow are listed below and detailed in the following sections.
@@ -56,7 +85,7 @@ The main steps involved in the forking workflow are listed below and detailed in
 
 **Note:** In the following sections, some git commands are provided as examples to illustrate a way to use the Forking workflow. Developers may use other git commands to follow the Forking workflow.
 
-## Forking
+## Why Choose Forking?
 
 * A fork is a copy of a repository. You manage your own fork.
 * Forks let you make changes to a project without affecting the original repository
@@ -67,7 +96,7 @@ For more details, please see [Working with forks](https://docs.github.com/en/git
 ## Create a fork:  
 
 *  Login to your personal GitHub account  
-*  Go to the official cod repository website (e.g. https://github.com/NOAA-EMC/fv3atm), click on “fork” on the top right corner.  You will see the repository in your own GitHub account.
+*  Go to the official code repository website (e.g. https://github.com/NOAA-EMC/fv3atm), click on “fork” on the top right corner.  You will see the repository in your own GitHub account.
 
 ## Configure remotes in cloned repository
 
