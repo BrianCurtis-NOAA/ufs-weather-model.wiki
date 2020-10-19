@@ -18,7 +18,7 @@
 |      └── ccpp-physics           |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
 |\|── WW3                        |       [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
-|\|-- MOM6 | [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
+|\|── MOM6 | [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
 
 ## Before you start:
 If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
