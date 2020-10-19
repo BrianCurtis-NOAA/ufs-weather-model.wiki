@@ -10,27 +10,26 @@
   1. [Check Your Results](Getting-Started#5-check-your-results)
 
 - **Developer Information**
-  - [[Commit Queue]]
-  - [[Templates for issues and pull requests available]]
-  - [Making code changes in the UFS weather model using the GitHub repository](../Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
-  - [[Running regression tests|Running-regression-test-using-rt.sh]]
-  - [[Running unit tests|Running-unit-tests-using-utest]]
+  - [Commit Queue](Commit-Queue)
+  - [Templates for issues and pull requests available](Templates-for-issues-and-pull-requests-available)
+  - [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
+  - [Running regression tests](Running-regression-test-using-rt.sh)
+  - [Running unit tests](Running-unit-tests-using-utest)
 
-- **[[Regression Test Policy for Weather Model Platforms and Compilers]]** 
+- **[Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)** 
 
 ---
-**Wiki Links**
-* [[UFS|https://github.com/ufs-community/ufs/wiki]]
+* **[UFS](/ufs-community/ufs/wiki) Links**
 
-_Applications (include workflow)_
-* [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
-* [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
+  * _Applications (include workflow)_
+    * [UFS Medium Range Weather Application](/ufs-community/ufs-mrweather-app/wiki)
+    * [UFS Short Range Weather Application](/ufs-community/ufs-srweather-app/wiki)
 
-_Models_
-* [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
-* [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
-* [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
+  * _Models_
+    * [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki)
+    * [UFS Subseasonal to Seasonal Model](https://github.com/ufs-community/ufs-s2s-model/wiki)
+    * [UFS Hurricane Analysis and Forecast System Model](https://github.com/ufs-community/ufs-hafs-model/wiki)
 
-_Utilities_
-* [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
-* [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies
+  * _Utilities_
+    * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
+    * [NCEPLIBS-external](/NOAA-EMC/NCEPLIBS-external/wiki) - builds external library dependencies
