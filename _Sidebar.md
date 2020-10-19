@@ -12,7 +12,7 @@
 **Developer Information**
 * [[Commit Queue]]
 * [[Templates for issues and pull requests available]]
-* [[Making code changes in the UFS weather model using the GitHub repository]]
+* [[Making code changes in the UFS weather model using the GitHub repository|Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents]]
 * [[Running regression tests|https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh]]
 * [[Running unit tests|https://github.com/ufs-community/ufs-weather-model/wiki/Running-unit-tests-using-utest]]
 
