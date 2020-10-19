@@ -1,24 +1,35 @@
-## UFS model and components repository  
-* The UFS weather model umbrella repository has a hierarchical code structure.
+# UFS-Model Code Development
+## Obtaining code
+1. Forking the authoritative repository
+1. Cloning your fork
+1. Checking out the develop branch
+1. Retrieve submodule files
+## Making changes & Committing
+### Create feature/bugfix branch
+## Pushing code 
+
+* We use a hierarchical code structure.
 * The model and its subcomponents are housed in authoritative (official) repositories. The UFS weather model uses git submodules to manage its subcomponents.
 * All the authoritative repositories are read-only for users.
 * Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
 * Branches under the authoritative repositories are protected.
 
-## UFS weather model repository structure  
-| Hierarchy of repositories        |      Authoritative repo URL      |
-| :--- | :--- |
-|ufs-weather-model        |              [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|
-|\|── FMS                 |              [https://github.com/NOAA-GFDL/FMS](https://github.com/NOAA-GFDL/FMS) |
-|\|── NEMS                |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS) |
-|      └── NCEPLIBS-pyprodutil   |       [https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil](https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil)|
-|\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
-|      └── GFDL_atmos_cubed_sphere |     [https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere](https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere)|
-|      └──  ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
-|      └── ccpp-physics           |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
-|\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
-|\|── WW3                        |       [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
-|\|── MOM6 | [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
+## [ufs-weather-model](/ufs-community/ufs-weather-model)
+* [FMS](/NOAA-GFDL/FMS)
+* [NEMS](/NOAA-EMC/NEMS)
+  * [NCEPLIBS-pyprodutil](/NOAA-EMC/NCEPLIBS-pyprodutil)
+* [fv3atm](/NOAA-EMC/fv3atm)
+  * [GFDL_atmos_cubed_sphere](/NOAA-EMC/GFDL_atmos_cubed_sphere)
+  * [ccpp-framework](/NCAR/ccpp-framework)
+  * [ccpp-physics](/NCAR/ccpp-physics)
+* [stochastic_physics](/noaa-psd/stochastic_physics)
+* [WW3](/NOAA-EMC/WW3)
+* **MOM6-interface**
+  * [MOM6](/NOAA-EMC/MOM6)
+* **CICE-interface**
+  * [CICE6](/NOAA-EMC/CICE6)
+* **CMEPS-interface**
+  * [CMEPS](/NOAA-EMC/CMEPS)
 
 ## Before you start:
 If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
