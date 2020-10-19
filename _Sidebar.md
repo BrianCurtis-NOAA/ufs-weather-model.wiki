@@ -16,16 +16,15 @@
   * [Running regression tests](Running-regression-test-using-rt.sh)
   * [Running unit tests](Running-unit-tests-using-utest)
   * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
-
-#### [UFS](/ufs-community/ufs/wiki) Applications (include workflow)
+---
+### [UFS](/ufs-community/ufs/wiki)
+#### Applications (include workflow)
   * [UFS Medium Range Weather Application](/ufs-community/ufs-mrweather-app/wiki)
   * [UFS Short Range Weather Application](/ufs-community/ufs-srweather-app/wiki)
-
-#### [UFS](/ufs-community/ufs/wiki) Models
+#### Models
   * [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki)
   * [UFS Subseasonal to Seasonal Model](https://github.com/ufs-community/ufs-s2s-model/wiki)
   * [UFS Hurricane Analysis and Forecast System Model](https://github.com/ufs-community/ufs-hafs-model/wiki)
-
-#### [UFS](/ufs-community/ufs/wiki) Utilities
+#### Utilities
   * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
   * [NCEPLIBS-external](/NOAA-EMC/NCEPLIBS-external/wiki) - builds external library dependencies
