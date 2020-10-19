@@ -1,0 +1,28 @@
+#!/bin/bash
+#BSUB -o out
+#BSUB -J ufs_simple_test_case
+#BSUB -G __ACCOUNT__ 
+##BSUB -P __ACCOUNT__
+#BSUB -q __QUEUE_OR_QOS__
+#BSUB -n 8
+#BSUB -W 01:00
+
+# Setup environment
+module use __PATH_TO_MODULEFILE__
+module load __MODULEFILE__
+
+echo "Model started:  " `date`
+
+# Run ufs_weather_model using MPI
+__MPIEXEC__ -np 8 ./ufs_weather_model
+exec_s=$?
+
+echo "Model ended:    " `date`
+
+if [[ "$exec_s" != 0 ]]; then
+  echo "RESULT: ERROR ${exec_s}"
+else
+  echo "RESULT: SUCCESS"
+fi
+
+exit
