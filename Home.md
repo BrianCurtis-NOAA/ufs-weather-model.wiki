@@ -18,6 +18,12 @@ The ufs-weather-model repository supports several UFS applications. It contains 
   * [ccpp-physics](/NCAR/ccpp-physics)
 * [stochastic_physics](/noaa-psd/stochastic_physics)
 * [WW3](/NOAA-EMC/WW3)
+* **MOM6-interface**
+  * [MOM6](/NOAA-EMC/MOM6)
+* **CICE-interface**
+  * [CICE6](/NOAA-EMC/CICE6)
+* **CMEPS-interface**
+  * [CMEPS](/NOAA-EMC/CMEPS)
 
 In this list, the subcomponent names are linked to their authoritative repositories. The ufs-weather-model uses git submodule to manage the subcomponents. Developers may need to work with several subcomponents at the same time and need to get their changes committed to the components' authoritative repositories. To do that, developers need to follow the code management practices of the authoritative repositories. Once the component authoritative repositories have been updated, the changes will be brought into the ufs-weather-model repository by its code managers.
 
