@@ -102,6 +102,22 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
     ```
     * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your pull request.
 ## Regression Testing
+* Developers need to fully test their branch, always sync the feature branch with the latest develop/master branch in official repository constantly  
+* When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository, run regression test
+
+* For ufs-weather-model:    
+
+```cd ufs-weather-model/tests``` (under your feature branch)
+
+To run GNU compiler RT 
+```
+setenv NEMS_COMPILER GNU
+./rt.sh -fe -l rt_gnu.conf    # for full regression test
+./rt.sh -ce -l rt_gnu.conf    # to create baseline
+./rt.sh -h                    # display help
+```
+
+Please write down the new baseline location on the supported platforms in user’s pull request, so that the code managers can copy the baseline to the official location. 
 ### Directory structure of tests/
 ### Setting up regression tests
 ### Starting regression tests
