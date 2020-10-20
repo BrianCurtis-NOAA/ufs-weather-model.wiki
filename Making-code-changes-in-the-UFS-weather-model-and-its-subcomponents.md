@@ -107,7 +107,7 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
 ## Developing in subcomponents
 While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked ufs-weather-model reposotiry to bring in the changes you have made to subcomponents.
 ### Bringing in your changes from subcomponents
-* Before Cloning
+* Before Cloning:
     * On your fork in GitHub edit your .gitmodules file.
     * If you made changes in fv3atm that you want to bring in to test in ufs-weather-model you would edit:
         ```
@@ -116,7 +116,7 @@ While developing in subcomponents, the process of forking into your account, clo
         url = https://github.com/NOAA-EMC/fv3atm
         branch = develop
         ```
-    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of fv3atm to look like this
+    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of fv3atm to look like this:
         ```
         [submodule "FV3"]
         path = FV3
@@ -125,7 +125,22 @@ While developing in subcomponents, the process of forking into your account, clo
         url = https://github.com/<your_github_username>/fv3atm
         branch = <your branch name>
         ```
-    * then `clone` and `submodule update` as previously instructed
+    * then `clone`, `checkout` and `submodule update` as previously instructed.
+* After `clone` and `submodule update`:
+    * You should update your .gitmodules file as instructed above.
+    * cd into your FV3:
+        ```cd FV3```
+    * update your remotes
+        ```
+        git remote rename origin upstream
+        git remote add origin https://github.com/<your_github_username>/fv3atm
+        ```
+    * checkout your branch
+        ```
+        git fetch origin
+        git checkout origin/<your_branch_name>
+        ```
+        * NOTE: You can verify your branch by typing in `git branch`.
 ## Regression Testing
 * Developers need to fully test their branch, always sync the feature branch with the latest develop/master branch in official repository constantly  
 * When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository, run regression test
