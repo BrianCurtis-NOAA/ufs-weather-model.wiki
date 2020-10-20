@@ -107,7 +107,7 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
 ## Developing in subcomponents
 While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked ufs-weather-model reposotiry to bring in the changes you have made to subcomponents.
 ### Bringing in your changes from subcomponents
-* Before Cloning:
+* If you haven't cloned your fork yet using `git clone`:
     * On your fork in GitHub edit your .gitmodules file.
     * If you made changes in fv3atm that you want to bring in to test in ufs-weather-model you would edit:
         ```
@@ -126,7 +126,7 @@ While developing in subcomponents, the process of forking into your account, clo
         branch = <your branch name>
         ```
     * then `clone`, `checkout` and `submodule update` as previously instructed.
-* After `clone` and `submodule update`:
+* If you have already used `clone` and `submodule update` locally:
     * You should update your .gitmodules file as instructed above.
     * cd into your FV3:
         ```cd FV3```
