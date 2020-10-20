@@ -9,6 +9,8 @@ The development process for the UFS-Model has been structured to make best use o
     * Forking
     * Cloning and setup
     * Committing
+* Developing in subcomponents
+    * Bringing in your changes from subcomponents
 * Regression Testing
     * Directory structure of tests/
     * Setting up regression tests
@@ -102,6 +104,28 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
     git commit -m "Type an explanation of the change or edit or fix here"
     ```
     * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your pull request.
+## Developing in subcomponents
+While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked ufs-weather-model reposotiry to bring in the changes you have made to subcomponents.
+### Bringing in your changes from subcomponents
+* Before Cloning
+    * On your fork in GitHub edit your .gitmodules file.
+    * If you made changes in fv3atm that you want to bring in to test in ufs-weather-model you would edit:
+        ```
+        [submodule "FV3"]
+        path = FV3
+        url = https://github.com/NOAA-EMC/fv3atm
+        branch = develop
+        ```
+    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of fv3atm to look like this
+        ```
+        [submodule "FV3"]
+        path = FV3
+        #url = https://github.com/NOAA-EMC/fv3atm
+        #branch = develop
+        url = https://github.com/<your_github_username>/fv3atm
+        branch = <your branch name>
+        ```
+    * then `clone` and `submodule update` as previously instructed
 ## Regression Testing
 * Developers need to fully test their branch, always sync the feature branch with the latest develop/master branch in official repository constantly  
 * When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository, run regression test
