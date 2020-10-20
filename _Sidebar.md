@@ -22,9 +22,8 @@
   * [UFS Medium Range Weather Application](/ufs-community/ufs-mrweather-app/wiki)
   * [UFS Short Range Weather Application](/ufs-community/ufs-srweather-app/wiki)
 #### Models
-  * [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki)
-  * [UFS Subseasonal to Seasonal Model](https://github.com/ufs-community/ufs-s2s-model/wiki)
-  * [UFS Hurricane Analysis and Forecast System Model](https://github.com/ufs-community/ufs-hafs-model/wiki)
+  * [UFS Weather Model](/ufs-community/ufs-weather-model/wiki)
+  * [UFS Hurricane Analysis and Forecast System Model](/ufs-community/ufs-hafs-model/wiki)
 #### Utilities
   * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
   * [NCEPLIBS-external](/NOAA-EMC/NCEPLIBS-external/wiki) - builds external library dependencies
