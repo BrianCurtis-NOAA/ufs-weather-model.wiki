@@ -147,7 +147,7 @@ While developing in subcomponents, the process of forking into your account, clo
     ./rt.sh -fe -l rt_gnu.conf
     ```
     * NOTE: This example is for those that are using the GNU compiler. 
-* For an in-depth tutorial on Regression Testing please see the [Regression Testing](../Running-regression-test-using-rt.sh) section.
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.
 
 ## Pushing code and pull requests 
 * Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on github inside the branch you created
