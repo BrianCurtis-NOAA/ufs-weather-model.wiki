@@ -142,25 +142,14 @@ While developing in subcomponents, the process of forking into your account, clo
         ```
         * NOTE: You can verify your branch by typing in `git branch`.
 ## Regression Testing
-* Developers need to fully test their branch, always sync the feature branch with the latest develop/master branch in official repository constantly  
-* When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository, run regression test
-
-* For ufs-weather-model:    
-
-```cd ufs-weather-model/tests``` (under your feature branch)
-
-To run GNU compiler RT 
-```
-setenv NEMS_COMPILER GNU
-./rt.sh -fe -l rt_gnu.conf    # for full regression test
-./rt.sh -ce -l rt_gnu.conf    # to create baseline
-./rt.sh -h                    # display help
-```
-
-Please write down the new baseline location on the supported platforms in user’s pull request, so that the code managers can copy the baseline to the official location. 
-### Directory structure of tests/
-### Setting up regression tests
-### Starting regression tests
+* Regression testing is your way to prove to us that the changes you are proposing through a pull request do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
+    ```
+    setenv NEMS_COMPILER GNU
+    cd tests
+    ./rt.sh -fe -l rt_gnu.conf
+    ```
+    * NOTE: This example is for those that are using the GNU compiler. 
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](../Running-regression-test-using-rt.sh) section.
 
 ## Pushing code and pull requests 
 * Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on github inside the branch you created
