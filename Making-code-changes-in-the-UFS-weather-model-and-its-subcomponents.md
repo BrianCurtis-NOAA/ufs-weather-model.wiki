@@ -12,9 +12,7 @@ The development process for the UFS-Model has been structured to make best use o
 * Developing in subcomponents
     * Bringing in your changes from subcomponents
 * Regression Testing
-    * Directory structure of tests/
-    * Setting up regression tests
-    * Starting regression tests
+    * Steps for proper regression testing
 * Pushing and pull requests
     * Setting up remotes
     * Pushing Changes
