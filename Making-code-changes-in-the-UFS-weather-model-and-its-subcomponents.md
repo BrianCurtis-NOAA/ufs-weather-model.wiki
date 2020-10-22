@@ -7,7 +7,7 @@ The development process for the [UFS-Weather-Model] has been structured to make 
     * Repository Structure
     * Submodules
 * First step
-    * Creating [Issues] for feature or bugfix
+    * Creating a GitHub [Issue] for feature or bugfix
 * Obtaining code and committing changes
     * Forking
     * Cloning and setup
@@ -62,7 +62,7 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
 * Branches under the authoritative repositories are protected.
 
 ## First step
-All development on the [UFS-Weather-Model] repository **MUST** have a GitHub [Issues] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
+All development on the [UFS-Weather-Model] repository **MUST** have a GitHub [Issue] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
 ## Obtaining code (Using [UFS-Weather-Model] repository as an example)
 ### Before you start:
@@ -215,5 +215,4 @@ Please create an [Issue] if you have any questions/suggestions.
 <!--- URL SHORTCUTS/LINKS HERE --->
 [UFS-Weather-Model]: https://github.com/ufs-community/ufs-weather-model
 [PR]: ../pulls
-[Issues]: ../issues
 [Issue]: ./issues
