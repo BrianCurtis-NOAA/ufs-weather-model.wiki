@@ -224,4 +224,4 @@ Please create an issue at: [https://github.com/ufs-community/ufs-weather-model/i
 
 <!--- URL SHORTCUTS/LINKS HERE --->
 [UFS-Model]: https://github.com/ufs-community/ufs-weather-model
-[PR]: pulls
+[PR]: ../pulls
