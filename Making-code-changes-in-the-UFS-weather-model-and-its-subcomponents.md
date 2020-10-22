@@ -192,6 +192,7 @@ A [PR] tells the code managers that your code changes from your feature branch a
 * The users feature branch should be merged with the corresponding branch in the authoritative repository with all of the conflicts resolved.
 * Regression test needs to be passed on all of the supported platforms.
     * Code manager(s) will run the regression test on the required platforms that users don’t have access to.
+       *If a user needs a test run on a system they do not have access to, then please note this in a draft PR. Once all tests pass, then the PR may be submitted for review.
 
 #### Creating a [PR]
 1. Go to the your_github_account repository, choose your branch, then click on “new pull request”.
