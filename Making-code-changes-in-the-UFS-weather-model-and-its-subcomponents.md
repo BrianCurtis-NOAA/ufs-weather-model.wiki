@@ -1,7 +1,7 @@
-# [UFS-Model] Code Development
+# [UFS-Weather-Model] Code Development
 
 ## Introduction
-The development process for the [UFS-Model] has been structured to make best use of the tools git/github provides for code development. Here is a brief summary of whats included in this page:
+The development process for the [UFS-Weather-Model] has been structured to make best use of the tools git/github provides for code development. Here is a brief summary of whats included in this page:
 
 * Intro
     * Repository Structure
@@ -27,19 +27,19 @@ The development process for the [UFS-Model] has been structured to make best use
 
 ## Intro
 ### Build structure and submodules
-The [UFS-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
-#### [UFS-Model] Repository Structure:
+The [UFS-Weather-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
+#### [UFS-Weather-Model] Repository Structure:
 * Model build files:
     * CMakeLists.txt -- Top level build instructions for CMake.
-    * cmake/ -- Files used by CMake in building [UFS-Model].
+    * cmake/ -- Files used by CMake in building [UFS-Weather-Model].
 * System setup:
     * conf/ -- model specific flag and variables for multiple machine types.
     * modulefiles/ -- machine specific variables for build.
 * Testing:
     * tests/* -- Regression testing files.
 * GIT specific files:
-    * .gitmodules -- Defines the submodules needed for proper build of [UFS-Model].
-#### **[UFS-Model] Submodules**
+    * .gitmodules -- Defines the submodules needed for proper build of [UFS-Weather-Model].
+#### **[UFS-Weather-Model] Submodules**
 * [FMS](/NOAA-GFDL/FMS)
 * [NEMS](/NOAA-EMC/NEMS)
   * [NCEPLIBS-pyprodutil](/NOAA-EMC/NCEPLIBS-pyprodutil)
@@ -56,15 +56,15 @@ The [UFS-Model] uses a CMake build environment which parallels well with the hie
 * **CMEPS-interface**
   * [CMEPS](/NOAA-EMC/CMEPS)
 #### Notes
-* The model and its subcomponents are housed in authoritative (official) repositories. The [UFS-Model] uses git submodules to manage its subcomponents.
+* The model and its subcomponents are housed in authoritative (official) repositories. The [UFS-Weather-Model] uses git submodules to manage its subcomponents.
 * All the authoritative repositories are read-only for users.
 * Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
 * Branches under the authoritative repositories are protected.
 
 ## First step
-All development on the [UFS-Model] repository **MUST** have a GitHub [Issues] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
+All development on the [UFS-Weather-Model] repository **MUST** have a GitHub [Issues] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
-## Obtaining code (Using [UFS-Model] repository as an example)
+## Obtaining code (Using [UFS-Weather-Model] repository as an example)
 ### Before you start:
 *If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
   * [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
@@ -110,11 +110,11 @@ All development on the [UFS-Model] repository **MUST** have a GitHub [Issues] cr
     ```
     * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR].
 ## Developing in subcomponents
-While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked [UFS-Model] reposotiry to bring in the changes you have made to subcomponents.
+While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked [UFS-Weather-Model] reposotiry to bring in the changes you have made to subcomponents.
 ### Bringing in your changes from subcomponents
 * If you haven't cloned your fork yet using `git clone`:
     * On your fork in GitHub edit your .gitmodules file.
-    * If you made changes in fv3atm that you want to bring in to test in [UFS-Model] you would edit:
+    * If you made changes in fv3atm that you want to bring in to test in [UFS-Weather-Model] you would edit:
         ```
         [submodule "FV3"]
         path = FV3
@@ -185,7 +185,7 @@ Once all of your commits have been completed and you've passed all the regressio
     * NOTE: Make sure you choose the remote of origin as that is where your personal fork of the authoritative repository is.
     * NOTE: Make sure to match the branch name you created earlier (i.e. feature/newfeaturename).
 ### [Pull Requests](../pulls)
-A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Model] application repository   
+A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Weather-Model] application repository   
 
 #### Before making a [PR]
 * Make sure that an [Issue] has been created.
@@ -213,7 +213,7 @@ Reviews allow collaborators to comment on the changes proposed in [PR]'s, approv
 Please create an [Issue] if you have any questions/suggestions.
 
 <!--- URL SHORTCUTS/LINKS HERE --->
-[UFS-Model]: https://github.com/ufs-community/ufs-weather-model
+[UFS-Weather-Model]: https://github.com/ufs-community/ufs-weather-model
 [PR]: ../pulls
 [Issues]: ../issues
 [Issue]: ./issues
