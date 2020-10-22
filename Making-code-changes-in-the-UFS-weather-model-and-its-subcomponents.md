@@ -16,7 +16,7 @@ The development process for the [UFS-Model] has been structured to make best use
     * Bringing in your changes from subcomponents
 * Regression Testing
     * Steps for proper regression testing
-* Pushing and PR's
+* Pushing and [PR]'s
     * Setting up remotes
     * Pushing Changes
     * Creating a PR
@@ -224,3 +224,4 @@ Please create an issue at: [https://github.com/ufs-community/ufs-weather-model/i
 
 <!--- URL SHORTCUTS/LINKS HERE --->
 [UFS-Model]: https://github.com/ufs-community/ufs-weather-model
+[PR]: pulls
