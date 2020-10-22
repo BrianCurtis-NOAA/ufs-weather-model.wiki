@@ -7,7 +7,7 @@ The development process for the [UFS-Model] has been structured to make best use
     * Repository Structure
     * Submodules
 * First step
-    * Creating issue for feature or bugfix
+    * Creating [Issues] for feature or bugfix
 * Obtaining code and committing changes
     * Forking
     * Cloning and setup
@@ -22,6 +22,7 @@ The development process for the [UFS-Model] has been structured to make best use
     * Creating a PR
 * Specifics for NOAA Staff
 
+## Intro
 ### Build structure and submodules
 The [UFS-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
 #### [UFS-Model] Repository Structure:
@@ -220,8 +221,9 @@ Once all of your commits have been completed and you've passed all the regressio
 * Add specific configurations or setup steps for NOAA staff that use NOAA HPC systems
 
 ## Questions/suggestions
-Please create an issue at: [https://github.com/ufs-community/ufs-weather-model/issues](https://github.com/ufs-community/ufs-weather-model/issues) if you have any questions/suggestions.
+Please create an [Issue] if you have any questions/suggestions.
 
 <!--- URL SHORTCUTS/LINKS HERE --->
 [UFS-Model]: https://github.com/ufs-community/ufs-weather-model
 [PR]: ../pulls
+[Issues]: ../issues
