@@ -1,10 +1,13 @@
-# UFS-Model Code Development
+# [UFS-Model] Code Development
+
 ## Introduction
-The development process for the UFS-Model has been structured to make best use of the tools git/github provides for code development. Here is a brief summary of whats included in this page:
+The development process for the [UFS-Model] has been structured to make best use of the tools git/github provides for code development. Here is a brief summary of whats included in this page:
 
 * Intro
-    * Build Structure
     * Repository Structure
+    * Submodules
+* First step
+    * Creating issue for feature or bugfix
 * Obtaining code and committing changes
     * Forking
     * Cloning and setup
@@ -13,28 +16,26 @@ The development process for the UFS-Model has been structured to make best use o
     * Bringing in your changes from subcomponents
 * Regression Testing
     * Steps for proper regression testing
-* Pushing and pull requests
+* Pushing and PR's
     * Setting up remotes
     * Pushing Changes
-    * Creating a Pull Request
+    * Creating a PR
 * Specifics for NOAA Staff
 
-### Build structure and build tools
-The UFS uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
-* UFS Structure:
-    * Model build files:
-        * CMakeLists.txt -- Top level build instructions for CMake.
-        * cmake/ -- Files used by CMake in building UFS.
-    * System setup:
-        * conf/ -- model specific flag and variables for multiple machine types.
-        * modulefiles/ -- machine specific variables for build.
-    * Testing:
-        * tests/* -- Regression testing files.
-    * GIT specific files:
-        * .gitmodules -- Defines the submodules needed for proper build of UFS.
-### Repository Structure
-#### GIT version control using GIT submodules for UFS subcomponents
-**UFS-[Weather](/ufs-community/ufs-weather-model)-Model Submodules**
+### Build structure and submodules
+The [UFS-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
+#### [UFS-Model] Repository Structure:
+* Model build files:
+    * CMakeLists.txt -- Top level build instructions for CMake.
+    * cmake/ -- Files used by CMake in building UFS.
+* System setup:
+    * conf/ -- model specific flag and variables for multiple machine types.
+    * modulefiles/ -- machine specific variables for build.
+* Testing:
+    * tests/* -- Regression testing files.
+* GIT specific files:
+    * .gitmodules -- Defines the submodules needed for proper build of UFS.
+#### **[UFS-Model] Submodules**
 * [FMS](/NOAA-GFDL/FMS)
 * [NEMS](/NOAA-EMC/NEMS)
   * [NCEPLIBS-pyprodutil](/NOAA-EMC/NCEPLIBS-pyprodutil)
@@ -51,23 +52,25 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
 * **CMEPS-interface**
   * [CMEPS](/NOAA-EMC/CMEPS)
 #### Notes
-* The model and its subcomponents are housed in authoritative (official) repositories. The UFS weather model uses git submodules to manage its subcomponents.
+* The model and its subcomponents are housed in authoritative (official) repositories. The [UFS-Model] uses git submodules to manage its subcomponents.
 * All the authoritative repositories are read-only for users.
 * Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
 * Branches under the authoritative repositories are protected.
 
-## Obtaining UFS code (Using ufs-weather-model repository as an example)
+## First step
+All development on the [UFS-Model] repository **MUST** have a GitHub Issue created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request (PR) which is why every PR must be linked with at least one issue
+
+## Obtaining UFS code (Using [UFS-Model] repository as an example)
 ### Before you start:
 *If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
   * [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
   * [Get added to the NOAA-EMC org people list](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.8w6uqmrbvpyg)
 
 ### Forking the authoritative repository
-* Why Choose Forking?
   * A fork is a copy of a repository. You manage your own fork.
   * Forks let you make changes to a project without affecting the original repository.
   * You can fetch updates from the original repository.
-  * You can submit changes to the original repository with pull requests.
+  * You can submit changes to the original repository with PR's.
   * For more details, please see [Working with forks](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks).
 ### Cloning and setup of local repository
 * Create a fork via github:  
@@ -101,7 +104,7 @@ The UFS uses a CMake build environment which parallels well with the hierarchica
     ```shell
     git commit -m "Type an explanation of the change or edit or fix here"
     ```
-    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your pull request.
+    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your PR.
 ## Developing in subcomponents
 While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked ufs-weather-model reposotiry to bring in the changes you have made to subcomponents.
 ### Bringing in your changes from subcomponents
@@ -140,7 +143,7 @@ While developing in subcomponents, the process of forking into your account, clo
         ```
         * NOTE: You can verify your branch by typing in `git branch`.
 ## Regression Testing
-* Regression testing is your way to prove to us that the changes you are proposing through a pull request do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
+* Regression testing is your way to prove to us that the changes you are proposing through a PR do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
     ```
     setenv NEMS_COMPILER GNU
     cd tests
@@ -149,24 +152,27 @@ While developing in subcomponents, the process of forking into your account, clo
     * NOTE: This example is for those that are using the GNU compiler. 
 * For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.
 
-## Pushing code and pull requests 
-* Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on github inside the branch you created
+## Pushing code and PR's 
+Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on github inside the branch you created
+
 ### Setting up remotes
-* First you need to setup your remotes to add the authoritative repository:
-    ```shell
-    git remote add upstream https://github.com/ufs-community/ufs-weather-model
-    ```
-* Next you should confirm it was added to your remotes by issuing the command:
+1. Check to see if you already have an origin and upstream remote location set up
     ```shell
     git remote -v
     ```
-    * You should see something like:
+    * You should see something like the following if it is already setup correctly:
     ```shell
     upstream        https://github.com/ufs-community/ufs-weather-model (fetch)  
     upstream        https://github.com/ufs-community/ufs-weather-model (push)  
     origin  https://github.com/your_github_account/ufs-weather-model (fetch)  
     origin  https://github.com/your_github_account/ufs-weather-model (push)
     ```  
+1. If you are missing upstream then you need to setup your remotes to add the authoritative repository:
+    ```shell
+    git remote add upstream https://github.com/ufs-community/ufs-weather-model
+    ```
+1. Last you should check again to make sure your remotes look like above.
+    
 ### Pushing Changes
 * Push all your commits to your fork.
     ```shell
@@ -174,29 +180,29 @@ While developing in subcomponents, the process of forking into your account, clo
     ```
     * NOTE: Make sure you choose the remote of origin as that is where your personal fork of the authoritative repository is.
     * NOTE: Make sure to match the branch name you created earlier (i.e. feature/newfeaturename).
-### Creating a Pull Request
+### Creating a PR
 #### Our methodology
-* Pull requests (PR) tells people that your code changes from your feature branch are ready to be merged into a repository (develop branch in official repository)
-* An issue needs to be created associated with the pull request. The issue should cover all the features in detail.
-* Before making a pull request, users’ feature branch should be merged with the corresponding branch in the authoritative repository. All the conflicts should be resolved. Regression test needs to be passed on at least one of the supported platforms.
-* Users submit a pull request (PR) for code commit. If PRs for several repositories are cross-referenced in the description of the PR, and a note needs to be placed in each PR.
+* A PR tells people that your code changes from your feature branch are ready to be merged into a repository (develop branch in official repository)
+* An issue needs to be created associated with the PR. The issue should cover all the features in detail.
+* Before making a PR, users’ feature branch should be merged with the corresponding branch in the authoritative repository. All the conflicts should be resolved. Regression test needs to be passed on at least one of the supported platforms.
+* Users submit a PR for code commit. If PR's for several repositories are cross-referenced in the description of the PR, and a note needs to be placed in each PR.
 * Code manager(s) will run the regression test on the required platforms that users don’t have access to.
 * Code managers will add reviewers.
 * At least one reviewer with write permission needs to give approval before the code can be committed.
 
 #### Steps
-* You need to make a pull request for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make PR to each repository until the UFS application repository   
+* You need to make a PR for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make PR to each repository until the UFS application repository   
 * To make a PR, first go to the your_github_account repository, choose your branch, then click on “new pull request”.
-* In the next page, choose base repository and base branch. By default, pull requests are based on the parent repository default branch.
-* Write down a title and some in the “write comments” description for your pull request in the “write” box. If you know the PR number of other associated repository in your commit, add them in the “write” box.
+* In the next page, choose base repository and base branch. By default, PR's are based on the parent repository default branch.
+* Write down a title and some in the “write comments” description for your PR in the “write” box. If you know the PR number of other associated repository in your commit, add them in the “write” box.
 * click on “Create Pull Request” button.
 * Making PR for other repositories in your commit. Remember to write down all the associated PRs in each of the PR. To do this, go to your PR in the official repository. In the box with title “your_github_account commented on…”, on the right, there is a button with “...”, click on it, and choose “edit”, at the end of the description, add” “associated PRs”, then list all the PRs.
 
 #### Code review
-* Reviews allow collaborators to comment on the changes proposed in pull requests, approve the changes, or request further changes before the pull request is merged.
+* Reviews allow collaborators to comment on the changes proposed in PR's, approve the changes, or request further changes before the PR is merged.
 * Anyone with read access can review and comment on the changes it proposes.
-* Repository collaborators can assign a pull request review to any person that has been explicitly granted read access to a user-owned repository. * *
-* Organization members can assign a pull request review to any person or team with read access to a repository.
+* Repository collaborators can assign a PR review to any person that has been explicitly granted read access to a user-owned repository. * *
+* Organization members can assign a PR review to any person or team with read access to a repository.
 * To assign reviewers:
     * Go to the PR from repository GitHub webpage, click on “Reviewers” on the right sidebar, type in the GitHub account of the reviewer.
 * Review a PR
@@ -207,7 +213,7 @@ While developing in subcomponents, the process of forking into your account, clo
     * After you finish reviewing a file, click on “viewed” on the right of the header of the file. The file will collapse, and it will be unmarked as viewed  
 * Submit code review
     * After reviewing the files in the PR, your can submit your review.
-    * On the pull request, click on “Files changed”
+    * On the PR, click on “Files changed”
     * Above the changed code, click Review changes
     * Type a comment summarizing your feedback on the proposed changes.
 ## Specifics for NOAA staff
@@ -215,3 +221,6 @@ While developing in subcomponents, the process of forking into your account, clo
 
 ## Questions/suggestions
 Please create an issue at: [https://github.com/ufs-community/ufs-weather-model/issues](https://github.com/ufs-community/ufs-weather-model/issues) if you have any questions/suggestions.
+
+<!--- URL SHORTCUTS/LINKS HERE --->
+[UFS-Model]: https://github.com/ufs-community/ufs-weather-model
