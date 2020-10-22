@@ -19,7 +19,10 @@ The development process for the [UFS-Model] has been structured to make best use
 * Pushing and [PR]'s
     * Setting up remotes
     * Pushing Changes
-    * Creating a PR
+    * Creating a [PR]
+        * Before making a [PR]
+        * Creating a [PR]
+        * Code review
 * Specifics for NOAA Staff
 
 ## Intro
@@ -28,14 +31,14 @@ The [UFS-Model] uses a CMake build environment which parallels well with the hie
 #### [UFS-Model] Repository Structure:
 * Model build files:
     * CMakeLists.txt -- Top level build instructions for CMake.
-    * cmake/ -- Files used by CMake in building UFS.
+    * cmake/ -- Files used by CMake in building [UFS-Model].
 * System setup:
     * conf/ -- model specific flag and variables for multiple machine types.
     * modulefiles/ -- machine specific variables for build.
 * Testing:
     * tests/* -- Regression testing files.
 * GIT specific files:
-    * .gitmodules -- Defines the submodules needed for proper build of UFS.
+    * .gitmodules -- Defines the submodules needed for proper build of [UFS-Model].
 #### **[UFS-Model] Submodules**
 * [FMS](/NOAA-GFDL/FMS)
 * [NEMS](/NOAA-EMC/NEMS)
@@ -59,9 +62,9 @@ The [UFS-Model] uses a CMake build environment which parallels well with the hie
 * Branches under the authoritative repositories are protected.
 
 ## First step
-All development on the [UFS-Model] repository **MUST** have a GitHub Issue created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request (PR) which is why every PR must be linked with at least one issue
+All development on the [UFS-Model] repository **MUST** have a GitHub [Issues] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
-## Obtaining UFS code (Using [UFS-Model] repository as an example)
+## Obtaining code (Using [UFS-Model] repository as an example)
 ### Before you start:
 *If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
   * [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
@@ -71,7 +74,7 @@ All development on the [UFS-Model] repository **MUST** have a GitHub Issue creat
   * A fork is a copy of a repository. You manage your own fork.
   * Forks let you make changes to a project without affecting the original repository.
   * You can fetch updates from the original repository.
-  * You can submit changes to the original repository with PR's.
+  * You can submit changes to the original repository with [PR]'s.
   * For more details, please see [Working with forks](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks).
 ### Cloning and setup of local repository
 * Create a fork via github:  
@@ -105,13 +108,13 @@ All development on the [UFS-Model] repository **MUST** have a GitHub Issue creat
     ```shell
     git commit -m "Type an explanation of the change or edit or fix here"
     ```
-    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your PR.
+    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR].
 ## Developing in subcomponents
-While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked ufs-weather-model reposotiry to bring in the changes you have made to subcomponents.
+While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented here. The steps that follow pertain to what needs to be done inside your forked [UFS-Model] reposotiry to bring in the changes you have made to subcomponents.
 ### Bringing in your changes from subcomponents
 * If you haven't cloned your fork yet using `git clone`:
     * On your fork in GitHub edit your .gitmodules file.
-    * If you made changes in fv3atm that you want to bring in to test in ufs-weather-model you would edit:
+    * If you made changes in fv3atm that you want to bring in to test in [UFS-Model] you would edit:
         ```
         [submodule "FV3"]
         path = FV3
@@ -144,7 +147,7 @@ While developing in subcomponents, the process of forking into your account, clo
         ```
         * NOTE: You can verify your branch by typing in `git branch`.
 ## Regression Testing
-* Regression testing is your way to prove to us that the changes you are proposing through a PR do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
+* Regression testing is your way to prove to us that the changes you are proposing through a [PR] do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
     ```
     setenv NEMS_COMPILER GNU
     cd tests
@@ -153,7 +156,7 @@ While developing in subcomponents, the process of forking into your account, clo
     * NOTE: This example is for those that are using the GNU compiler. 
 * For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.
 
-## Pushing code and PR's 
+## Pushing code and [PR]'s 
 Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on github inside the branch you created
 
 ### Setting up remotes
@@ -181,42 +184,28 @@ Once all of your commits have been completed and you've passed all the regressio
     ```
     * NOTE: Make sure you choose the remote of origin as that is where your personal fork of the authoritative repository is.
     * NOTE: Make sure to match the branch name you created earlier (i.e. feature/newfeaturename).
-### Creating a PR
-#### Our methodology
-* A PR tells people that your code changes from your feature branch are ready to be merged into a repository (develop branch in official repository)
-* An issue needs to be created associated with the PR. The issue should cover all the features in detail.
-* Before making a PR, users’ feature branch should be merged with the corresponding branch in the authoritative repository. All the conflicts should be resolved. Regression test needs to be passed on at least one of the supported platforms.
-* Users submit a PR for code commit. If PR's for several repositories are cross-referenced in the description of the PR, and a note needs to be placed in each PR.
-* Code manager(s) will run the regression test on the required platforms that users don’t have access to.
-* Code managers will add reviewers.
-* At least one reviewer with write permission needs to give approval before the code can be committed.
+### [Pull Requests](../pulls)
+A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Model] application repository   
 
-#### Steps
-* You need to make a PR for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make PR to each repository until the UFS application repository   
-* To make a PR, first go to the your_github_account repository, choose your branch, then click on “new pull request”.
-* In the next page, choose base repository and base branch. By default, PR's are based on the parent repository default branch.
-* Write down a title and some in the “write comments” description for your PR in the “write” box. If you know the PR number of other associated repository in your commit, add them in the “write” box.
-* click on “Create Pull Request” button.
-* Making PR for other repositories in your commit. Remember to write down all the associated PRs in each of the PR. To do this, go to your PR in the official repository. In the box with title “your_github_account commented on…”, on the right, there is a button with “...”, click on it, and choose “edit”, at the end of the description, add” “associated PRs”, then list all the PRs.
+#### Before making a [PR]
+* Make sure that an [Issue] has been created.
+* The users feature branch should be merged with the corresponding branch in the authoritative repository with all of the conflicts resolved.
+* Regression test needs to be passed on all of the supported platforms.
+    * Code manager(s) will run the regression test on the required platforms that users don’t have access to.
+
+#### Creating a [PR]
+1. Go to the your_github_account repository, choose your branch, then click on “new pull request”.
+1. In the next page, choose base repository and base branch. By default, [PR]'s are based on the parent repository default branch.
+1. Provide a Title
+1. Fill out the template provided
+1. Click on “Create Pull Request” button.
 
 #### Code review
-* Reviews allow collaborators to comment on the changes proposed in PR's, approve the changes, or request further changes before the PR is merged.
+Reviews allow collaborators to comment on the changes proposed in [PR]'s, approve the changes, or request further changes before the [PR] is merged.
+* Code managers will add reviewers.
+* At least one reviewer with write permission needs to give approval before the code can be committed.
 * Anyone with read access can review and comment on the changes it proposes.
-* Repository collaborators can assign a PR review to any person that has been explicitly granted read access to a user-owned repository. * *
-* Organization members can assign a PR review to any person or team with read access to a repository.
-* To assign reviewers:
-    * Go to the PR from repository GitHub webpage, click on “Reviewers” on the right sidebar, type in the GitHub account of the reviewer.
-* Review a PR
-    * Go to the PR from repository GitHub webpage, click on “files changed”.
-    * To comment the line of code, and click the blue comment icon in front of the line. To add a comment on multiple lines, click and drag to select the range of lines, then click the blue comment icon.
-    * In the comment field, type your comment.
-* Marking a file as viewed
-    * After you finish reviewing a file, click on “viewed” on the right of the header of the file. The file will collapse, and it will be unmarked as viewed  
-* Submit code review
-    * After reviewing the files in the PR, your can submit your review.
-    * On the PR, click on “Files changed”
-    * Above the changed code, click Review changes
-    * Type a comment summarizing your feedback on the proposed changes.
+
 ## Specifics for NOAA staff
 * Add specific configurations or setup steps for NOAA staff that use NOAA HPC systems
 
@@ -227,3 +216,4 @@ Please create an [Issue] if you have any questions/suggestions.
 [UFS-Model]: https://github.com/ufs-community/ufs-weather-model
 [PR]: ../pulls
 [Issues]: ../issues
+[Issue]: ./issues
